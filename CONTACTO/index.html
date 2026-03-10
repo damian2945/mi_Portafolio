@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Contacto — Gilberto Rodriguez</title>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;700;800&family=Space+Mono:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet"/>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<nav>
+  <a href="../index.html" class="nav-logo">GD<span style="color:var(--accent2)">.</span></a>
+  <ul class="nav-links">
+    <li><a href="../index.html">Inicio</a></li>
+    <li><a href="../PROYECTOS/index.html">Proyectos</a></li>
+    <li><a href="../CONTACTO/index.html" class="active">Contacto</a></li>
+  </ul>
+</nav>
+
+<!-- CONTACT LAYOUT -->
+<div class="contact-layout">
+  <!-- LEFT -->
+  <div class="contact-left">
+    <div class="bg-lines"></div>
+    <div class="contact-glow"></div>
+    <p class="contact-eyebrow">Hablemos</p>
+    <h1 class="contact-heading">¿Tienes un<br/><span>proyecto</span><br/>en mente?</h1>
+    <p class="contact-body">
+      Estoy abierto a colaboraciones, proyectos académicos o simplemente intercambiar ideas 
+      sobre tecnología. No dudes en escribirme.
+    </p>
+    <div class="contact-info">
+      <a class="contact-info-item" href="mailto:gilberto@example.com">
+        <div class="contact-icon">✉</div>
+        <div>
+          <div class="contact-detail-label">Email</div>
+          <div class="contact-detail-value">gilberto@ucol.mx</div>
+        </div>
+      </a>
+      <a class="contact-info-item" href="#">
+        <div class="contact-icon red">📍</div>
+        <div>
+          <div class="contact-detail-label">Ubicación</div>
+          <div class="contact-detail-value">Colima, México · UCOL</div>
+        </div>
+      </a>
+      <a class="contact-info-item" href="https://github.com/" target="_blank">
+        <div class="contact-icon yellow">🐙</div>
+        <div>
+          <div class="contact-detail-label">GitHub</div>
+          <div class="contact-detail-value">github.com/gilberto-r</div>
+        </div>
+      </a>
+    </div>
+  </div>
+
+  <!-- RIGHT -->
+  <div class="contact-right">
+    <p class="form-header">Enviar mensaje — Formulario de contacto</p>
+
+    <div class="form-row form-group">
+      <div>
+        <label class="form-label">Nombre</label>
+        <input class="form-input" type="text" placeholder="Tu nombre" id="nombre"/>
+      </div>
+      <div>
+        <label class="form-label">Email</label>
+        <input class="form-input" type="email" placeholder="tu@email.com" id="email"/>
+      </div>
+    </div>
+
+    <div class="form-group">
+      <label class="form-label">Asunto</label>
+      <select class="form-select" id="asunto">
+        <option value="">Selecciona una opción</option>
+        <option>Colaboración en proyecto</option>
+        <option>Propuesta académica</option>
+        <option>Consulta técnica</option>
+        <option>Otro</option>
+      </select>
+    </div>
+
+    <div class="form-group">
+      <label class="form-label">Mensaje</label>
+      <textarea class="form-textarea" placeholder="Cuéntame sobre tu proyecto o idea..." id="mensaje"></textarea>
+    </div>
+
+    <button class="btn-submit" onclick="handleSubmit()">Enviar Mensaje →</button>
+
+    <div class="form-success" id="successMsg">
+      <div class="success-icon">✓</div>
+      <div class="success-title">¡Mensaje enviado!</div>
+      <div class="success-text">Gracias por contactarme. Te responderé pronto.</div>
+    </div>
+  </div>
+</div>
+
+<!-- ABOUT CARDS -->
+<div class="about-section">
+  <div class="section-header">
+    <span class="section-num">03</span>
+    <h2 class="section-title">Sobre Mí</h2>
+    <div class="section-line"></div>
+  </div>
+  <div class="about-grid">
+    <div class="about-card">
+      <div class="about-card-icon">🛠</div>
+      <h3 class="about-card-title">Mentalidad Práctica</h3>
+      <p class="about-card-text">
+        Prefiero construir soluciones funcionales sobre discutir teorías. Cada proyecto que desarrollo 
+        tiene como objetivo resolver un problema real con tecnología concreta.
+      </p>
+    </div>
+    <div class="about-card">
+      <div class="about-card-icon">🔗</div>
+      <h3 class="about-card-title">Full-Stack Embedded</h3>
+      <p class="about-card-text">
+        Desde el microcontrolador hasta la nube, pasando por la app móvil. Me interesa conectar 
+        todo el stack tecnológico, del hardware al software y viceversa.
+      </p>
+    </div>
+    <div class="about-card">
+      <div class="about-card-icon">📚</div>
+      <h3 class="about-card-title">Aprendizaje Continuo</h3>
+      <p class="about-card-text">
+        Cursando múltiples áreas técnicas simultáneamente — IoT, ML, bases de datos, mobile — 
+        con el objetivo de ser un ingeniero versátil y bien fundamentado.
+      </p>
+    </div>
+  </div>
+</div>
+
+<!-- TEXT SECTION — extra párrafos para cumplir requisito -->
+<div class="text-section">
+  <div class="section-header" style="max-width:1200px">
+    <span class="section-num" style="font-family:'Syne',sans-serif;font-size:0.7rem;color:var(--accent);letter-spacing:2px">04</span>
+    <h2 style="font-family:'Syne',sans-serif;font-size:2rem;font-weight:800;letter-spacing:-1px">Mi Historia</h2>
+    <div style="flex:1;height:1px;background:var(--border)"></div>
+  </div>
+  <div class="text-block">
+    <p>
+      Soy estudiante de Ingeniería en tecnologias del internet en la Universidad de Colima (UCOL), 
+      con un perfil técnico orientado al desarrollo de sistemas embebidos, aplicaciones móviles y 
+      soluciones IoT. Mi formación combina teoría sólida con una fuerte vocación práctica.
+    </p>
+    <p>
+      A lo largo de mi carrera he desarrollado proyectos que van desde sistemas de monitoreo con 
+      microcontroladores ESP32 hasta aplicaciones móviles completas en Flutter con integración a 
+      Firebase. Cada proyecto ha sido una oportunidad para aprender, fallar, depurar y construir algo 
+      que funcione de verdad.
+    </p>
+    <p>
+      Me apasiona el espacio donde el hardware y el software se encuentran: programar un sensor para 
+      que sus datos lleguen en tiempo real a un dashboard en la nube, o diseñar una base de datos que 
+      soporte eficientemente una aplicación de e-commerce. Esa intersección es donde me siento más cómodo.
+    </p>
+    <p>
+      Actualmente busco colaboraciones, proyectos interesantes y retos técnicos que me permitan 
+      seguir creciendo como ingeniero. Si tienes una idea o proyecto, me encantaría escucharlo.
+    </p>
+  </div>
+</div>
+
+<footer>
+  <p class="footer-text">© 2025 Gilberto Damian · UCOL — Ing. Sistemas Computacionales</p>
+  <div class="footer-links">
+    <a href="../index.html">Inicio</a>
+    <a href="../PROYECTOS/index.html">Proyectos</a>
+    <a href="../CONTACTO/index.html">Contacto</a>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Proyectos — Gilberto Rodriguez</title>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;700;800&family=Space+Mono:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet"/>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<nav>
+  <a href="../index.html" class="nav-logo">GD<span style="color:var(--accent2)">.</span></a>
+  <ul class="nav-links">
+    <li><a href="../index.html">Inicio</a></li>
+    <li><a href="../PROYECTOS/index.html" class="active">Proyectos</a></li>
+    <li><a href="../CONTACTO/index.html">Contacto</a></li>
+  </ul>
+</nav>
+
+<div class="page-header">
+  <div class="page-header-bg">WORK</div>
+  <p class="breadcrumb">GR / <span>Proyectos</span></p>
+  <h1 class="page-title">Mis Proyectos</h1>
+  <p class="page-subtitle">Selección de proyectos académicos y personales desarrollados durante mi formación en ingeniería.</p>
+</div>
+
+<div class="filter-bar">
+  <button class="filter-btn active">Todos</button>
+  <button class="filter-btn">IoT</button>
+  <button class="filter-btn">Mobile</button>
+  <button class="filter-btn">ML / IA</button>
+  <button class="filter-btn">Bases de Datos</button>
+  <button class="filter-btn">Web</button>
+</div>
+
+<div class="projects-grid">
+
+  <!-- PROJECT 1 — FEATURED -->
+  <div class="project-card featured" style="animation-delay:0.1s">
+    <div class="project-image">🅿️</div>
+    <p class="project-num">001</p>
+    <div class="project-tags">
+      <span class="project-tag tag-iot">IoT</span>
+      <span class="project-tag tag-mobile">Cloud</span>
+    </div>
+    <h3 class="project-name">Sistema Inteligente de Estacionamiento</h3>
+    <p class="project-desc">
+      Sistema de monitoreo en tiempo real usando ESP32, sensores ultrasónicos y LDR para detectar 
+      ocupación de cajones. Barrera automática con servomotor, dashboard en Ubidots y alertas en tiempo real.
+    </p>
+    <div class="project-tech">
+      <span class="tech-chip">ESP32</span>
+      <span class="tech-chip">MicroPython</span>
+      <span class="tech-chip">Ubidots</span>
+      <span class="tech-chip">Ultrasónico HC-SR04</span>
+      <span class="tech-chip">Servo SG90</span>
+    </div>
+    <span class="project-arrow">↗</span>
+  </div>
+
+  <!-- PROJECT 2 -->
+  <div class="project-card" style="animation-delay:0.2s">
+    <p class="project-num">002</p>
+    <div class="project-tags">
+      <span class="project-tag tag-mobile">Mobile</span>
+    </div>
+    <h3 class="project-name">App E-Commerce Flutter</h3>
+    <p class="project-desc">
+      Aplicación de comercio electrónico con carrito, autenticación de usuarios, 
+      integración con APIs (DummyJSON, FakeStore) y Firebase como backend.
+    </p>
+    <div class="project-tech">
+      <span class="tech-chip">Flutter</span>
+      <span class="tech-chip">Dart</span>
+      <span class="tech-chip">Firebase</span>
+      <span class="tech-chip">REST API</span>
+    </div>
+    <span class="project-arrow">↗</span>
+  </div>
+
+  <!-- PROJECT 3 -->
+  <div class="project-card" style="animation-delay:0.3s">
+    <p class="project-num">003</p>
+    <div class="project-tags">
+      <span class="project-tag tag-ml">ML / IA</span>
+    </div>
+    <h3 class="project-name">Predictor de Enfermedades Cardiovasculares</h3>
+    <p class="project-desc">
+      Red neuronal para predicción de enfermedades cardíacas usando datasets reales. 
+      Análisis de datos, entrenamiento del modelo y evaluación de métricas de precisión.
+    </p>
+    <div class="project-tech">
+      <span class="tech-chip">Python</span>
+      <span class="tech-chip">TensorFlow</span>
+      <span class="tech-chip">Pandas</span>
+      <span class="tech-chip">Scikit-learn</span>
+    </div>
+    <span class="project-arrow">↗</span>
+  </div>
+
+  <!-- PROJECT 4 -->
+  <div class="project-card" style="animation-delay:0.35s">
+    <p class="project-num">004</p>
+    <div class="project-tags">
+      <span class="project-tag tag-db">Base de Datos</span>
+    </div>
+    <h3 class="project-name">Sistema Punto de Venta (POS)</h3>
+    <p class="project-desc">
+      Base de datos completa para sistema de punto de venta con triggers, vistas, 
+      procedimientos almacenados y consultas avanzadas en SQL Server y MongoDB.
+    </p>
+    <div class="project-tech">
+      <span class="tech-chip">SQL Server</span>
+      <span class="tech-chip">MongoDB</span>
+      <span class="tech-chip">Triggers</span>
+      <span class="tech-chip">Aggregation</span>
+    </div>
+    <span class="project-arrow">↗</span>
+  </div>
+
+  <!-- PROJECT 5 -->
+  <div class="project-card" style="animation-delay:0.4s">
+    <p class="project-num">005</p>
+    <div class="project-tags">
+      <span class="project-tag tag-iot">IoT</span>
+    </div>
+    <h3 class="project-name">Control de Acceso RFID</h3>
+    <p class="project-desc">
+      Sistema de control de acceso con módulo RFID RC522, autenticación de tarjetas 
+      y notificaciones por WhatsApp usando CallMeBot API.
+    </p>
+    <div class="project-tech">
+      <span class="tech-chip">ESP32</span>
+      <span class="tech-chip">RFID RC522</span>
+      <span class="tech-chip">MicroPython</span>
+      <span class="tech-chip">WhatsApp API</span>
+    </div>
+    <span class="project-arrow">↗</span>
+  </div>
+
+  <!-- PROJECT 6 -->
+  <div class="project-card" style="animation-delay:0.45s">
+    <p class="project-num">006</p>
+    <div class="project-tags">
+      <span class="project-tag tag-web">Web</span>
+      <span class="project-tag tag-db">Backend</span>
+    </div>
+    <h3 class="project-name">App Web Fullstack Node.js</h3>
+    <p class="project-desc">
+      Aplicación web completa con servidor Node.js, base de datos MySQL, 
+      autenticación y API REST para gestión de datos universitarios.
+    </p>
+    <div class="project-tech">
+      <span class="tech-chip">Node.js</span>
+      <span class="tech-chip">Express</span>
+      <span class="tech-chip">MySQL</span>
+      <span class="tech-chip">HTML/CSS/JS</span>
+    </div>
+    <span class="project-arrow">↗</span>
+  </div>
+
+</div>
+
+<!-- EDUCATION / COURSES SECTION -->
+<div class="edu-section">
+  <div class="section-header">
+    <span class="section-num">02</span>
+    <h2 class="section-title">Materias Actuales</h2>
+    <div class="section-line"></div>
+  </div>
+  <div class="courses-list">
+    <div class="course-item">
+      <div class="course-icon">🌐</div>
+      <div>
+        <div class="course-name">IoT y Cómputo Cognitivo</div>
+        <div class="course-sem">Semestre actual</div>
+      </div>
+    </div>
+    <div class="course-item">
+      <div class="course-icon">⚙️</div>
+      <div>
+        <div class="course-name">Sistemas Embebidos</div>
+        <div class="course-sem">Semestre actual</div>
+      </div>
+    </div>
+    <div class="course-item">
+      <div class="course-icon">📊</div>
+      <div>
+        <div class="course-name">Análisis de Señales</div>
+        <div class="course-sem">Semestre actual</div>
+      </div>
+    </div>
+    <div class="course-item">
+      <div class="course-icon">💻</div>
+      <div>
+        <div class="course-name">Programación Web</div>
+        <div class="course-sem">Semestre actual</div>
+      </div>
+    </div>
+    <div class="course-item">
+      <div class="course-icon">🗄️</div>
+      <div>
+        <div class="course-name">Base de Datos</div>
+        <div class="course-sem">Semestre actual</div>
+      </div>
+    </div>
+    <div class="course-item">
+      <div class="course-icon">📱</div>
+      <div>
+        <div class="course-name">Tecnologías Móviles</div>
+        <div class="course-sem">Semestre actual</div>
+      </div>
+    </div>
+    <div class="course-item">
+      <div class="course-icon">🇺🇸</div>
+      <div>
+        <div class="course-name">Inglés V</div>
+        <div class="course-sem">Semestre actual</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<footer>
+  <p class="footer-text">© 2025 Gilberto Rodriguez · UCOL</p>
+  <div class="footer-links">
+    <a href="../index.html">Inicio</a>
+    <a href="../PROYECTOS/index.html">Proyectos</a>
+    <a href="../CONTACTO/index.html">Contacto</a>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>

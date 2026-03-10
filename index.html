@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Gilberto Damian — Portfolio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;700;800&family=Space+Mono:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet"/>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<nav>
+  <a href="index.html" class="nav-logo">GD<span style="color:var(--accent2)">.</span></a>
+  <ul class="nav-links">
+    <li><a href="index.html" class="active">Inicio</a></li>
+    <li><a href="PROYECTOS/index.html">Proyectos</a></li>
+    <li><a href="CONTACTO/index.html">Contacto</a></li>
+  </ul>
+</nav>
+
+<!-- HERO -->
+<div class="hero">
+  <div class="hero-bg-grid"></div>
+  <div class="hero-glow"></div>
+  <div class="hero-glow2"></div>
+  <div class="hero-content">
+    <div class="hero-left">
+      <div class="hero-tag">Disponible para proyectos</div>
+      <h1 class="hero-name">Gilberto<br/><span>Damian</span></h1>
+      <p class="hero-title">Ing. Tecnologias Del Internet · UCOL</p>
+      <p class="hero-desc">
+        Estudiante de Ingeniería en Sistemas Computacionales apasionado por el desarrollo embebido, 
+        aplicaciones móviles e IoT. Construyo soluciones tecnológicas desde el hardware hasta la nube.
+      </p>
+      <div class="hero-actions">
+        <a href="PROYECTOS/index.html" class="btn-primary">Ver Proyectos</a>
+        <a href="CONTACTO/index.html" class="btn-outline">Contactar</a>
+      </div>
+    </div>
+    <div class="hero-card">
+      <p class="card-label">Stack tecnológico</p>
+      <div class="skills-grid">
+        <div class="skill-item"><span class="skill-dot"></span>Flutter / Dart</div>
+        <div class="skill-item"><span class="skill-dot"></span>ESP32 / Arduino</div>
+        <div class="skill-item"><span class="skill-dot red"></span>Python / ML</div>
+        <div class="skill-item"><span class="skill-dot red"></span>SQL / MongoDB</div>
+        <div class="skill-item"><span class="skill-dot yellow"></span>Node.js</div>
+        <div class="skill-item"><span class="skill-dot yellow"></span>Firebase</div>
+        <div class="skill-item"><span class="skill-dot"></span>MicroPython</div>
+        <div class="skill-item"><span class="skill-dot red"></span>Kotlin</div>
+      </div>
+      <div class="stat-row">
+        <div class="stat-item">
+          <div class="stat-num">8+</div>
+          <div class="stat-label">Materias</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-num">15+</div>
+          <div class="stat-label">Proyectos</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-num">5+</div>
+          <div class="stat-label">Lenguajes</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="full-divider"></div>
+
+<!-- TECH TABLE SECTION -->
+<section>
+  <div class="section-header">
+    <span class="section-num">01</span>
+    <h2 class="section-title">Tecnologías</h2>
+    <div class="section-line"></div>
+  </div>
+
+  <table class="tech-table">
+    <thead>
+      <tr>
+        <th>Tecnología</th>
+        <th>Categoría</th>
+        <th>Nivel</th>
+        <th>Uso</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Flutter / Dart</td>
+        <td><span class="tech-tag">MOBILE</span></td>
+        <td><div class="level-bar">
+          <div class="level-pip filled"></div><div class="level-pip filled"></div>
+          <div class="level-pip filled"></div><div class="level-pip filled"></div><div class="level-pip"></div>
+        </div></td>
+        <td>Apps móviles con Firebase, CRUD, e-commerce</td>
+      </tr>
+      <tr>
+        <td>ESP32 / Arduino</td>
+        <td><span class="tech-tag" style="background:rgba(255,61,107,0.08);border-color:rgba(255,61,107,0.2);color:var(--accent2)">IOT</span></td>
+        <td><div class="level-bar">
+          <div class="level-pip filled red"></div><div class="level-pip filled red"></div>
+          <div class="level-pip filled red"></div><div class="level-pip filled red"></div><div class="level-pip filled red"></div>
+        </div></td>
+        <td>Sensores, servos, Ubidots, sistemas embebidos</td>
+      </tr>
+      <tr>
+        <td>Python</td>
+        <td><span class="tech-tag" style="background:rgba(255,215,0,0.08);border-color:rgba(255,215,0,0.2);color:#ffd700">ML / DATA</span></td>
+        <td><div class="level-bar">
+          <div class="level-pip filled yellow"></div><div class="level-pip filled yellow"></div>
+          <div class="level-pip filled yellow"></div><div class="level-pip"></div><div class="level-pip"></div>
+        </div></td>
+        <td>Redes neuronales, predicción cardiovascular</td>
+      </tr>
+      <tr>
+        <td>SQL Server / MongoDB</td>
+        <td><span class="tech-tag">DB</span></td>
+        <td><div class="level-bar">
+          <div class="level-pip filled"></div><div class="level-pip filled"></div>
+          <div class="level-pip filled"></div><div class="level-pip filled"></div><div class="level-pip"></div>
+        </div></td>
+        <td>Triggers, vistas, procedimientos, agregaciones</td>
+      </tr>
+      <tr>
+        <td>Node.js</td>
+        <td><span class="tech-tag" style="background:rgba(255,215,0,0.08);border-color:rgba(255,215,0,0.2);color:#ffd700">BACKEND</span></td>
+        <td><div class="level-bar">
+          <div class="level-pip filled yellow"></div><div class="level-pip filled yellow"></div>
+          <div class="level-pip filled yellow"></div><div class="level-pip"></div><div class="level-pip"></div>
+        </div></td>
+        <td>APIs REST, aplicaciones web fullstack</td>
+      </tr>
+      <tr>
+        <td>Kotlin / Android</td>
+        <td><span class="tech-tag" style="background:rgba(255,61,107,0.08);border-color:rgba(255,61,107,0.2);color:var(--accent2)">MOBILE</span></td>
+        <td><div class="level-bar">
+          <div class="level-pip filled red"></div><div class="level-pip filled red"></div>
+          <div class="level-pip filled red"></div><div class="level-pip"></div><div class="level-pip"></div>
+        </div></td>
+        <td>RecyclerView, ViewBinding, login systems</td>
+      </tr>
+    </tbody>
+  </table>
+</section>
+
+<div class="full-divider"></div>
+
+<footer>
+  <p class="footer-text">© 2025 Gilberto Rodriguez · UCOL</p>
+  <div class="footer-links">
+    <a href="index.html">Inicio</a>
+    <a href="PROYECTOS/index.html">Proyectos</a>
+    <a href="CONTACTO/index.html">Contacto</a>
+  </div>
+</footer>
+
+</body>
+</html>
